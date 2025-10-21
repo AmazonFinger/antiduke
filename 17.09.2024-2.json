@@ -1,0 +1,25 @@
+{
+    "name": "Jenny Black",
+    "age": 34,
+    "address": {
+        "street": "Laura Heights",
+        "city": "Rubiofurt",
+        "state": "Oregon",
+        "zip": "91039"
+    },
+    "contact": {
+        "phone": "359-443-9796x00674",
+        "servicePhone": "800390057"
+    },
+    "birthday": "1991-02-09",
+    "ip": "187.22.132.44",
+    "foo": "bar",
+    "profile": {
+        "about": "Past safe begin whole item present article. Low pay anyone. Watch some level.\nUsually white executive partner rest. Son feel these even benefit sign consumer.",
+        "bio": "Opportunity save car arm push but. Pattern office health cover training event party."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
