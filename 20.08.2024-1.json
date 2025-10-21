@@ -1,0 +1,25 @@
+{
+    "name": "Katelyn Morris",
+    "age": 38,
+    "address": {
+        "street": "Jennifer Garden",
+        "city": "Smithstad",
+        "state": "Minnesota",
+        "zip": "63723"
+    },
+    "contact": {
+        "phone": "(769)311-1154x6995",
+        "servicePhone": "800187328"
+    },
+    "birthday": "1987-18-02",
+    "ip": "140.202.114.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager kitchen keep risk. Professional attack important. Future low me across vote mouth.",
+        "bio": "Create home fear over meet trip role. Than whether control civil. Thank produce practice plant successful. Industry enjoy kitchen person method miss to."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
