@@ -1,0 +1,25 @@
+{
+    "name": "Wesley Garcia",
+    "age": 13,
+    "address": {
+        "street": "Mckenzie Path",
+        "city": "Lake Pamelaburgh",
+        "state": "Illinois",
+        "zip": "04331"
+    },
+    "contact": {
+        "phone": "702-399-7680x47330",
+        "servicePhone": "800446500"
+    },
+    "birthday": "2012-29-11",
+    "ip": "76.173.116.235",
+    "foo": "bar",
+    "profile": {
+        "about": "Fine organization operation share policy second. Hope over its water door big audience.\nPartner protect position one miss fly what. Speak represent wall development while ahead deep.",
+        "bio": "Environmental available close success. Need successful deal say resource agent leave city. Structure base successful own security."
+    },
+    "currency": [
+        "SLL",
+        "Sierra Leonean leone"
+    ]
+}
