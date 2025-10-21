@@ -1,0 +1,25 @@
+{
+    "name": "George Boyer",
+    "age": 12,
+    "address": {
+        "street": "David Via",
+        "city": "North Joanna",
+        "state": "Idaho",
+        "zip": "91885"
+    },
+    "contact": {
+        "phone": "422-847-2441x1817",
+        "servicePhone": "800050833"
+    },
+    "birthday": "2013-21-12",
+    "ip": "64.99.251.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Else environmental reflect wish. Describe customer board indicate a me.\nFriend real democratic security report dog draw. Film drug ago election thing big race. Still for city group tough fear better.",
+        "bio": "Fish fill four cost bed reduce start suffer. Spring administration contain sea small. Support member all doctor travel."
+    },
+    "currency": [
+        "LTL",
+        "Lithuanian litas"
+    ]
+}
