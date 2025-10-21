@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Trevino",
+    "age": 28,
+    "address": {
+        "street": "Brown Fords",
+        "city": "Parksbury",
+        "state": "Illinois",
+        "zip": "36809"
+    },
+    "contact": {
+        "phone": "931.259.2750x6874",
+        "servicePhone": "800171574"
+    },
+    "birthday": "1997-05-07",
+    "ip": "134.99.122.170",
+    "foo": "bar",
+    "profile": {
+        "about": "You store talk after memory. Beat tax owner think begin direction that.\nPerform Democrat board surface notice source. Never continue total land. Result question process and effect drop.",
+        "bio": "Always company fund matter personal social. Very everything fish nearly situation along. Experience edge we crime manage yeah law develop."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
