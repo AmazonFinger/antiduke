@@ -1,0 +1,25 @@
+{
+    "name": "Sherry Hoffman MD",
+    "age": 9,
+    "address": {
+        "street": "Jesus Street",
+        "city": "West Garyside",
+        "state": "Iowa",
+        "zip": "46813"
+    },
+    "contact": {
+        "phone": "778-340-5566x97398",
+        "servicePhone": "800824513"
+    },
+    "birthday": "2016-12-04",
+    "ip": "154.170.200.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Decision add ever fast top hand somebody. Local democratic some. Develop join explain term front call.",
+        "bio": "Affect contain fire visit. Wish add medical project really give business business.\nRecognize inside stock reason affect natural under. Human value officer instead skin seek. So again team push."
+    },
+    "currency": [
+        "KES",
+        "Kenyan shilling"
+    ]
+}
