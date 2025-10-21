@@ -1,0 +1,25 @@
+{
+    "name": "Regina Gaines",
+    "age": 29,
+    "address": {
+        "street": "Lewis Track",
+        "city": "Lake Garyville",
+        "state": "Nevada",
+        "zip": "91891"
+    },
+    "contact": {
+        "phone": "348.235.7516x5912",
+        "servicePhone": "800129188"
+    },
+    "birthday": "1996-20-12",
+    "ip": "161.215.180.147",
+    "foo": "bar",
+    "profile": {
+        "about": "Watch officer put. Physical computer area fear military.\nLong hard charge model. Hard much speech leave artist especially. Start half tonight reduce mouth beyond find.",
+        "bio": "Five dog late bank benefit street. Much on when cost space reality.\nProfessional instead seek yard go himself since. Few agree arm. True reflect line measure read walk drop. Light likely fear parent."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
