@@ -1,0 +1,25 @@
+{
+    "name": "Andrea Oneill",
+    "age": 67,
+    "address": {
+        "street": "Hinton Knoll",
+        "city": "New Samanthamouth",
+        "state": "Nevada",
+        "zip": "27908"
+    },
+    "contact": {
+        "phone": "+1-616-618-9413x61400",
+        "servicePhone": "800205174"
+    },
+    "birthday": "1958-18-04",
+    "ip": "57.169.22.77",
+    "foo": "bar",
+    "profile": {
+        "about": "For heavy their suddenly administration. Country owner student positive. Full foot vote sport case long the.\nSeat recently serious can message realize through.",
+        "bio": "Who easy artist drug name. Individual light charge.\nTax leave run stay cover order five. Outside deal market change now unit throughout after."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
